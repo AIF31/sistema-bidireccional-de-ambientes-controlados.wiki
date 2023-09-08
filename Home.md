@@ -75,12 +75,12 @@ Para poder realizar el PID este se adaptó de una manera heurística. En donde l
 ![image](https://github.com/AIF31/sistema-bidireccional-de-ambientes-controlados/assets/127231224/c594bdc4-25e5-458b-a845-b1bb2a76d4fa)
 
 
-Resultado final.
+## Resultado final.
 
 Favor de ingresar al siguiente [link](https://www.canva.com/design/DAFt4BG2Kng/-ZdekxAuU5LWf_6K1AQNRw/edit?utm_content=DAFt4BG2Kng&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) en donde se muestra el funcionamiento del prototipo.
 
 
-Bibliografías.
+## Bibliografías.
 alldatasheet.es. (2023). SRD-05VDC-SL-C Datasheet(1/2 Pages) SONGLERELAY | Switching capacity available by 10A in spite of small size design for highdensity P.C. board mounting technique. Alldatasheet.es. https://html.alldatasheet.es/html-pdf/1132639/SONGLERELAY/SRD-05VDC-SL-C/853/1/SRD-05VDC-SL-C.html
 G. Hernández  Hugo Gustavo, Sistemas de control en tiempo continuo y discreto, 1st ed., vol. 1. Editorial digital del Tecnológico de Monterrey, 2015, pp.6--17.
 Xukyo. (2021). Controle varios motores con el Motor Shield V1 y Arduino. AranaCorp. https://www.aranacorp.com/es/controle-varios-motores-con-el-motor-shield-v1-y-arduino/
