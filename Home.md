@@ -1,6 +1,6 @@
 
-
-# Instituto Tecnológico y de Estudios Superiores de Monterrey
+# Reporte final.
+ Instituto Tecnológico y de Estudios Superiores de Monterrey
 
 
 Análisis de sistemas de control (Gpo 101)
@@ -8,11 +8,11 @@ Análisis de sistemas de control (Gpo 101)
 Evidencia 1. Reporte final.
 
 Autores: 
-* Josué Aldemar Garduño Gómez // A01733320
-* Jesús Alejandro Gómez Bautista // A01736171
-* Abraham Ortiz Castro // A01736196
-* Alan Iván Flores Juárez a01736001
-* Ulises Hernández Hernández A01735823
+* Josué Aldemar Garduño Gómez | A01733320
+* Jesús Alejandro Gómez Bautista | A01736171
+* Abraham Ortiz Castro | A01736196
+* Alan Iván Flores Juárez | A01736001
+* Ulises Hernández Hernández | A01735823
 
 
 Profesor: 
@@ -23,8 +23,6 @@ Viernes 8 de Septiembre de 2023
 
 Semestre (5) Ago-Dic 2023 
 Campus Puebla
-
-Reporte final.
 
 ## Introducción.
 Lo que se busca obtener al concluir este reto, es tener un sistema el cual ayude al cultivo de los tomates del socio formador CATEC. Siendo más específicos, el equipo propuso un sistema métrico bidireccional de ambientes controlados. En donde se va a tener un riel en donde va a estar colgado un robot y este se desplazará por todo el invernadero de los jitomates. El robot antes mencionado será capaz de tomar las variables físicas de temperatura, humedad y radiación. Estas variables serán censadas en diferentes alturas y áreas del invernadero, todo esto para hacer que la planta se encuentre en estados óptimos.
