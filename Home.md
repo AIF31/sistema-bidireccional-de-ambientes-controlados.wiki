@@ -1,11 +1,11 @@
 
 # Reporte final.
- Instituto Tecnológico y de Estudios Superiores de Monterrey
+ ### Instituto Tecnológico y de Estudios Superiores de Monterrey
 
 
-Análisis de sistemas de control (Gpo 101)
+### Análisis de sistemas de control (Gpo 101)
 
-Evidencia 1. Reporte final.
+### Evidencia 1
 
 Autores: 
 * Josué Aldemar Garduño Gómez | A01733320
